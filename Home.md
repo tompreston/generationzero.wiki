@@ -1,5 +1,7 @@
 Welcome to the generationzero wiki!
 
+[Video walkthrough 2016-02-03](https://youtu.be/XmG3LUdI5iE)
+
 ## Ideas for hosting
 All of these are really ghetto:
 

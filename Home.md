@@ -1,5 +1,7 @@
 Welcome to the generationzero wiki!
 
+[Design Brief](https://drive.google.com/file/d/0B5kbuucXQ-hOcUM0cWZ2dGtnaUk/view?usp=sharing)
+
 [Video walkthrough 2016-02-03](https://youtu.be/XmG3LUdI5iE)
 
 ## Ideas for hosting

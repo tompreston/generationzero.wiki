@@ -10,3 +10,4 @@ Website is now live! http://generationzero.org.uk/
 # Todo
 - Fix fonts
 - Author pages
+- Article image should appear at top of article

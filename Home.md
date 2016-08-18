@@ -11,3 +11,5 @@ Website is now live! http://generationzero.org.uk/
 - Fix fonts
 - Author pages
 - Article image should appear at top of article
+- Comments?
+- Tags?

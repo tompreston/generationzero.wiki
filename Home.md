@@ -8,8 +8,15 @@ Website is now live! http://generationzero.org.uk/
 
 
 # Todo
-- Fix fonts
 - Author pages
 - Article image should appear at top of article
 - Comments?
 - Tags?
+
+# Fonts Used
+- ClearBol
+- DINBla
+- FuturaStd
+- ITC Clearface
+
+I've managed to convert the top three into TTF but I can't open the bottom one.
